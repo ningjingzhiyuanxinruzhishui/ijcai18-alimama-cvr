@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw / processed data
+data/raw/*
+data/processed/*
+
+# Keep documentation files
+!data/raw/README.md
+!data/processed/README.md
+
+# Large data files
+*.parquet
+*.csv.gz
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Model files
+*.joblib
+*.pkl
+*.pickle
+
+# Temporary files
+*.tmp
+*.temp
+*.log

@@ -1,0 +1,4 @@
+experiment,auc,best_iteration,valid_domain_rows,oot_domain_rows,feature_count
+raw_window,0.9667188379166667,350,240000,240000,16
+hour_matched,0.8452764545967932,350,180713,180713,16
+hour_matched_no_hour,0.8466160794087783,350,180713,180713,15

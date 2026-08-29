@@ -1,0 +1,3 @@
+experiment,auc,best_iteration,valid_domain_rows,oot_domain_rows,feature_count,condition_label
+conditional_y_0,0.8364789793330747,350,107521,107521,20,0
+conditional_y_1,0.7129439307963971,183,3477,3477,20,1

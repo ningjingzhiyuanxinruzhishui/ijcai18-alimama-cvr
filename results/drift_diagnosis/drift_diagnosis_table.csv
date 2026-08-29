@@ -1,0 +1,10 @@
+layer,question,evidence
+Evaluation,Does the CVR jump remain after hour alignment?,Valid aligned CVR=0.008731; OOT aligned CVR=0.046089; ratio=5.279
+P(Y),Did the target positive rate change?,Source Valid CVR=0.005498; OOT CVR=0.046089
+P(Y),Can a global base-rate correction solve OOT?,LogLoss 0.203985 -> 0.183511; AUC 0.645310 -> 0.645310
+P(X),Are hour-matched raw covariates jointly distinguishable?,Raw no-hour adversarial AUC=0.846616
+P(X),Do safe behavior/relevance features increase domain separability?,Safe-enriched no-hour adversarial AUC=0.847163
+P(X|Y),Is X stable inside Y=0?,Conditional Y=0 adversarial AUC=0.836479
+P(X|Y),Is X stable inside Y=1?,Conditional Y=1 adversarial AUC=0.712944
+P(Y|X) proxy,Does frozen Source-score relationship remain stable?,Valid slope=1.097289; OOT slope=0.578337; interaction=-0.590926
+PIT,Do label-derived historical signals change across dates?,Max PIT feature PSI=0.663024
